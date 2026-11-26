@@ -19,11 +19,11 @@ A clean, modern, and feature-rich Android note-taking application built natively
 
 | Light Mode (Home) | Dark Mode (Home) |
 | :---: | :---: |
-| ![Light Home](Screenshot_20261126-185837_Zenote.jpg) | ![Dark Home](Screenshot_20261126-190027_Zenote.jpg) |
+| ![Light Home](Screenshot_20261126-190251_Zenote.jpg) | ![Dark Home](Screenshot_20261126-190027_Zenote.jpg) |
 
 | Side Menu (English) | Side Menu (Kurdish RTL) | Add Note Screen |
 | :---: | :---: | :---: |
-| ![Menu En](Screenshot_20261126-190251_Zenote.jpg) | ![Menu Ku](Screenshot_20261126-191815_Zenote.jpg) | ![Add Note](Screenshot_20261126-192618_Zenote.jpg) |
+| ![Menu En](Screenshot_20261126-185837_Zenote.jpg) | ![Menu Ku](Screenshot_20261126-191815_Zenote.jpg) | ![Add Note](Screenshot_20261126-192618_Zenote.jpg) |
 
 ---
 
