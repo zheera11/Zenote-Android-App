@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg">#141316</color>
+    <color name="background_logo">#FCF7F8</color>
+
+    <color name="card_pink">#2A2230</color>   <!-- Muted Wine -->
+    <color name="card_blue">#2D4356</color>   <!-- Deep Navy -->
+    <color name="card_beige">#5E4D34</color>  <!-- Toasted Walnut -->
+    <color name="card_green">#1F2D2B</color>  <!-- Slate Indigo (Replaced Green) -->
+
+    <color name="text_main">#FFFFFF</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="delete_red">#CE3426</color>
+    <color name="yellow">#9279F8</color>
+
+    <color name="blue">#3175F0</color>
+    <color name="drawer_background">#141316</color>
+    <color name="ic_launcher_background">#000000</color>
+    <color name="name">#FFFFFFFF</color>
+    <color name="icon_bg">#141316</color>
+
+
+</resources>

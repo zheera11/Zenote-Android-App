@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Zenote</string>
+    <string name="write_notes">Write Your Notes</string>
+    <string name="write_notes_description">Write your notes with title and description</string>
+    <string name="title_hint">Title</string>
+    <string name="description_hint">Description</string>
+    <string name="create">Create</string>
+    <string name="edit">Save</string>
+    <string name="home_nav">Home</string>
+    <string name="addNewNote">Add New Note</string>
+    <string name="seeAll">See All</string>
+    <string name="settings_nav">Settings</string>
+    <string name="about_nav">AboutUs</string>
+    <string name="changeLanguage_nav">Change Language</string>
+    <string name="title_warning">Warning!</string>
+    <string name="message_warning">Do you want  change language to Kurdish?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="rate_us">Rate Us</string>
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="toast">Thank you for your feedback</string>
+    <string name="exit">Exit</string>
+    <string name="exit_message">Are you sure you want to exit?</string>
+    <string name="choose_color">Choose Color</string>
+    <string name="color_pink">Pink</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_beige">Beige</string>
+    <string name="color_green">Green</string>
+    <string name="title_is_required">Title is required and must be less than 15 characters</string>
+    <string name="description_is_required">Description is required</string>
+    <string name="delete_note_warning">Are you sure you want to delete this note?</string>
+    <string name="snackbar_note_undo">Are you want to undo this note?</string>
+    <string name="toast_delete_note_undo">The note was successfully restored</string>
+    <string name="type_note">Note type</string>
+    <string name="important_note">Important note</string>
+    <string name="quick_note">Quick note</string>
+    <string name="normal_note">Normal note</string>
+    <string name="side_note">Side note</string>
+    <string name="note_type_is_required">Note type is required</string>
+    <string name="open">Open</string>
+    <string name="close">Close</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="zheera">Zheera</string>
+    <string name="search_note">Search your notes...</string>
+    <string name="no_notes_found">No notes found !</string>
+
+
+
+
+
+
+
+
+    <string-array name="note_type">
+
+        <item>@string/type_note</item>
+        <item>@string/normal_note</item>
+        <item>@string/quick_note</item>
+        <item>@string/important_note</item>
+        <item>@string/side_note</item>
+
+    </string-array>
+
+
+    <string-array name="colors_array">
+        <item>@string/choose_color</item>
+        <item>@string/color_pink</item>
+        <item>@string/color_beige</item>
+        <item>@string/color_blue</item>
+        <item>@string/color_green</item>
+    </string-array>
+
+
+    <string name="start">Start</string>
+    <string name="skip">Skip</string>
+    <string name="language">Language</string>
+    <string name="title_1">Write your thoughts</string>
+    <string name="title_2">Stay organized</string>
+    <string name="title_3">Your notes, your way</string>
+
+</resources>

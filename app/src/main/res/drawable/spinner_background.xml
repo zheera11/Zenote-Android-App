@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base background -->
+    <item android:drawable="@drawable/background_item" />
+
+    <!-- Arrow icon -->
+    <item
+        android:drawable="@drawable/outline_keyboard_arrow_down_24"
+        android:gravity="end|center_vertical"
+        android:start="12dp"
+        android:end="12dp" />
+</layer-list>

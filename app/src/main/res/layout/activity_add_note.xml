@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    tools:context=".My_App.AddNote">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            >
+
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@+id/back_icon"
+                android:layout_width="50dp"
+                android:layout_height="30dp"
+                app:lottie_rawRes="@raw/left"
+                app:lottie_colorFilter="@color/text_main"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="20dp"
+                android:background="@drawable/background_item"
+                android:backgroundTint="@color/card_beige"
+                app:lottie_autoPlay="true"
+                app:lottie_loop="true"
+                android:clickable="true"
+                android:focusable="true"
+                android:onClick="back"
+                />
+
+
+            <EditText
+                android:id="@+id/title"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:hint="@string/title_hint"
+                android:fontFamily="sans-serif-medium"
+                android:background="@drawable/background_item"
+                android:layout_margin="40dp"
+                android:inputType="text"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:textAlignment="viewStart"
+                android:textColorHint="@color/text_secondary"
+                android:textColor="@color/text_main"
+                android:textSize="20dp"
+                />
+
+            <EditText
+                android:id="@+id/description"
+                android:layout_width="match_parent"
+                android:layout_height="130dp"
+                android:hint="@string/description_hint"
+                android:fontFamily="sans-serif-medium"
+                android:background="@drawable/background_item"
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="40dp"
+                android:layout_marginBottom="40dp"
+                android:inputType="textMultiLine"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:paddingTop="10dp"
+                android:textAlignment="viewStart"
+                android:textColorHint="@color/text_secondary"
+                android:textColor="@color/text_main"
+                android:textSize="20dp"
+                android:gravity="top|start"
+                />
+
+
+            <Spinner
+                android:id="@+id/spinner_note_type"
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:background="@drawable/spinner_background"
+                android:layout_marginBottom="40dp"
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="40dp"
+                android:paddingStart="20dp"
+                android:paddingEnd="40dp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/text_main"
+                android:textSize="20dp"
+                android:spinnerMode="dialog"
+                />
+
+            <Spinner
+                android:id="@+id/spinner"
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:background="@drawable/spinner_background"
+                android:layout_marginBottom="40dp"
+                android:layout_marginStart="40dp"
+                android:layout_marginEnd="40dp"
+                android:paddingStart="20dp"
+                android:paddingEnd="40dp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/text_main"
+                android:textSize="20dp"
+                android:spinnerMode="dialog"
+                />
+
+            <Button
+                android:id="@+id/create_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:backgroundTint="@color/card_beige"
+                android:fontFamily="sans-serif-medium"
+                android:onClick="addNote"
+                android:text="@string/create"
+                android:textColor="@color/text_main"
+                android:textSize="18dp"
+
+                />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+
+</LinearLayout>

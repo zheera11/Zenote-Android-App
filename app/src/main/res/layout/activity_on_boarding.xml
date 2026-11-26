@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".My_App.onBoarding"
+    >
+
+    <Button
+        android:id="@+id/skip_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="15dp"
+        android:text="@string/skip"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="19dp"
+        android:textColor="@color/blue"
+        android:textStyle="bold"
+        android:layout_marginRight="-5dp"
+        android:background="#00000000"
+        android:onClick="skip"
+        android:drawableEnd="@drawable/outline_done_all_24"
+
+
+        />
+
+    <Button
+        android:id="@+id/language_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="-5dp"
+        android:text="@string/language"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="19dp"
+        android:textColor="@color/blue"
+        android:textStyle="bold"
+        android:background="#00000000"
+        android:onClick="changeLanguage"
+        android:drawableLeft="@drawable/outline_language_24"
+
+
+        />
+
+
+
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/view_pager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/start_btn"
+        android:layout_below="@id/skip_btn"
+        android:contentDescription=".">
+
+    </androidx.viewpager.widget.ViewPager>
+
+    <Button
+        android:id="@+id/next_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="10dp"
+        android:background="#00000000"
+        android:contentDescription="."
+        android:drawableEnd="@drawable/outline_arrow_forward_ios_24"
+        android:drawableRight="@drawable/outline_arrow_forward_ios_24"
+        android:onClick="next"
+        android:textColor="@color/blue"
+        android:textSize="27dp"
+        android:textStyle="bold"
+
+        />
+
+    <Button
+        android:id="@+id/start_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginBottom="130dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="sans-serif-medium"
+        android:onClick="skip"
+        android:text="@string/start"
+        android:textColor="@color/white"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        android:visibility="invisible"
+
+        />
+
+    <LinearLayout
+
+        android:id="@+id/do_list"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="20dp"
+        android:orientation="horizontal"/>
+
+
+
+</RelativeLayout>

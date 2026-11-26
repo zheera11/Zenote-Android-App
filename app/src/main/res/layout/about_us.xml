@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/about_phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Phone: +964 770 463 0669"
+        android:textSize="18sp"
+        android:padding="20dp"
+        android:drawableStart="@drawable/outline_call_24"
+        android:fontFamily="sans-serif-medium"
+        android:drawablePadding="15dp"
+        android:layout_margin="10dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="@drawable/background_item"
+        />
+
+    <TextView
+        android:id="@+id/about_facebook"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Facebook: Zheer Jabar"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="18sp"
+        android:padding="20dp"
+        android:layout_margin="10dp"
+        android:drawableStart="@drawable/facebook"
+        android:drawablePadding="15dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="@drawable/background_item"/>
+
+    <TextView
+        android:id="@+id/about_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Email: zheerjabar357@gmail.com"
+        android:textSize="18sp"
+        android:padding="19dp"
+        android:fontFamily="sans-serif-medium"
+        android:drawableStart="@drawable/gmail"
+        android:drawablePadding="15dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="@drawable/background_item"
+        android:layout_margin="10dp"
+        />
+
+</LinearLayout>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zenote</string>
+    <string name="write_notes">تێبینیەکانت بنووسە</string>
+    <string name="write_notes_description">تێبینیەکانت بنووسە لەگەڵ ناونیشان و بابەت</string>
+    <string name="title_hint">ناونیشان</string>
+    <string name="description_hint">بابەت</string>
+    <string name="create">دروستکردن</string>
+    <string name="edit">پاشەکەوت کردن</string>
+    <string name="home_nav">پەڕەی سەرەکی</string>
+    <string name="addNewNote">زیادکردنی تێبینی نوێ</string>
+    <string name="seeAll">بینینی هەموو</string>
+    <string name="settings_nav">رێکخستنەکان</string>
+    <string name="about_nav">دەربارەی ئێمە</string>
+    <string name="changeLanguage_nav">گۆڕینی زمان</string>
+    <string name="title_warning">ئاگاداری!</string>
+    <string name="message_warning">دەتەوێت زمان بگۆڕیت بۆ ئینگلیزی؟</string>
+    <string name="yes">بەڵێ</string>
+    <string name="no">نەخێر</string>
+    <string name="rate_us">هەڵسەنگاندنمان بۆ بکە</string>
+    <string name="submit">ناردن</string>
+    <string name="cancel">پاشگەزبوونەوە</string>
+    <string name="toast">سوپاس بۆ کاردانەوەت</string>
+    <string name="exit">دەرچوون</string>
+    <string name="exit_message">ئایا دڵنیای کە دەتەوێت دەربچیت؟</string>
+    <string name="choose_color">رەنگێک هەڵبژێرە</string>
+    <string name="color_pink">پەمەیی</string>
+    <string name="color_blue">شین</string>
+    <string name="color_beige">بێجی</string>
+    <string name="color_green">سەوز</string>
+    <string name="title_is_required">ناونیشان پێویستە و دەبێت لە ١٥ پیت کەمتر بێت             </string>
+    <string name="description_is_required">بابەت پێویستە</string>
+    <string name="delete_note_warning">ئایا تۆ دڵنیای کە دەتەوێت ئەم تێبینیە بسڕیتەوە؟</string>
+    <string name="snackbar_note_undo">ئایا دەتەوێت تێبینیەکە بگەڕێنیتەوە؟</string>
+    <string name="toast_delete_note_undo">تێبینیەکە بەسەرکەوتوویی گەڕێندرایەوە</string>
+    <string name="type_note">جۆری تێبینی</string>
+    <string name="important_note">تێبینی گرنگ</string>
+    <string name="quick_note">تێبینی خێرا</string>
+    <string name="normal_note">تێبینی ئاسایی</string>
+    <string name="side_note">تێبینی لاوەکی</string>
+    <string name="note_type_is_required">جۆری تێبینی پێویستە</string>
+    <string name="open">Open</string>
+    <string name="close">Close</string>
+    <string name="dark_mode">دۆخی تاریک</string>
+    <string name="zheera">Zheera</string>
+    <string name="search_note">بەدواگەڕانی تێبینیەکانت...</string>
+    <string name="no_notes_found">هیچ تێبینیەک نەدۆزرایەوە !</string>
+
+    <string-array name="note_type">
+
+        <item>@string/type_note</item>
+        <item>@string/normal_note</item>
+        <item>@string/quick_note</item>
+        <item>@string/important_note</item>
+        <item>@string/side_note</item>
+
+    </string-array>
+
+
+    <string-array name="colors_array">
+        <item>@string/choose_color</item>
+        <item>@string/color_pink</item>
+        <item>@string/color_beige</item>
+        <item>@string/color_blue</item>
+        <item>@string/color_green</item>
+    </string-array>
+
+
+    <string name="start">دەست پێکردن</string>
+    <string name="skip">پەڕاندن</string>
+    <string name="language">زمان</string>
+    <string name="title_1">بیرۆکەکانت بنووسە</string>
+    <string name="title_2">رێکخراو بمێنەرەوە</string>
+    <string name="title_3">تێبینیەکانت، رێگاکەتە</string>
+</resources>

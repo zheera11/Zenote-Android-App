@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/menu">
+
+
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/home_nav"
+            android:title="@string/home_nav"
+            android:icon="@drawable/home"
+            />
+        <item
+           android:id="@+id/addNew_nav"
+            android:title="@string/addNewNote"
+            android:icon="@drawable/add"
+            />
+        <item
+            android:id="@+id/darkMode_nav"
+            android:title="@string/dark_mode"
+            app:actionLayout="@layout/dark_mode_switch"
+            android:icon="@drawable/dark_mode"
+            app:showAsAction="always" />
+
+
+    </group>
+
+
+    <item android:title="@string/settings_nav">
+
+
+        <menu>
+
+            <group android:checkableBehavior="single">
+
+            <item
+                android:id="@+id/changeLanguage_nav"
+                android:title="@string/changeLanguage_nav"
+                android:icon="@drawable/change_lang"
+                />
+            <item
+                android:id="@+id/about_nav"
+                android:title="@string/about_nav"
+                android:icon="@drawable/about"
+                />
+            <item
+                android:id="@+id/rate_nav"
+                android:title="@string/rate_us"
+                android:icon="@drawable/rate"
+
+                />
+
+                <item
+                    android:id="@+id/exit_nav"
+                    android:title="@string/exit"
+                    android:icon="@drawable/exit"
+                    />
+
+            </group>
+
+        </menu>
+
+    </item>
+
+
+</menu>
+

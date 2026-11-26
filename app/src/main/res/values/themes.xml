@@ -1,0 +1,78 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NoteApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- This line makes the whole app background change automatically -->
+        <item name="android:windowBackground">@color/bg</item>
+
+        <!-- Customize your light theme here. -->
+        <item name="alertDialogTheme">@style/CustomAlertDialog</item>
+
+        <!-- Apply pop animation to all buttons, image buttons and FABs globally -->
+        <item name="android:buttonStyle">@style/AnimatedButton</item>
+        <item name="imageButtonStyle">@style/AnimatedImageButton</item>
+        <item name="floatingActionButtonStyle">@style/AnimatedFAB</item>
+    </style>
+
+    <style name="Theme.NoteApp" parent="Base.Theme.NoteApp" />
+
+    <!-- Animated Button Styles -->
+    <style name="AnimatedButton" parent="Widget.Material3.Button">
+        <item name="android:stateListAnimator">@animator/button_pop</item>
+    </style>
+
+    <style name="AnimatedImageButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:stateListAnimator">@animator/button_pop</item>
+    </style>
+
+    <style name="AnimatedFAB" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="android:stateListAnimator">@animator/button_pop</item>
+    </style>
+
+    <style name="ShapeAppearance.Material3.FloatingActionButton.Round" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Custom Alert Dialog Theme -->
+    <style name="CustomAlertDialog" parent="Theme.Material3.DayNight.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/alert_background</item>
+        <item name="android:windowTitleStyle">@style/CustomDialogTitle</item>
+        <item name="android:textAppearanceMedium">@style/CustomDialogMessage</item>
+        <item name="buttonBarPositiveButtonStyle">@style/CustomDialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/CustomDialogButton</item>
+        <item name="android:windowAnimationStyle">@style/DialogWindowAnimation</item>
+    </style>
+
+    <style name="DialogWindowAnimation">
+        <item name="android:windowEnterAnimation">@anim/dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_exit</item>
+    </style>
+
+    <!-- Custom Title Style -->
+    <style name="CustomDialogTitle" parent="TextAppearance.AppCompat.Title">
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Custom Message Style -->
+    <style name="CustomDialogMessage" parent="TextAppearance.AppCompat.Medium">
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Custom Button Style for Dialogs -->
+    <style name="CustomDialogButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:background">@drawable/btn_dialog</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:stateListAnimator">@animator/button_pop</item>
+    </style>
+
+</resources>
